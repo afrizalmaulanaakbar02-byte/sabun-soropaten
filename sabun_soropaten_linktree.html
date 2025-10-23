@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabun Handmade Soropaten — Link</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#7dd3fc;
+      --muted:#94a3b8;
+      --white:#ffffff;
+      --radius:16px;
+      --maxw:720px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#071029 0%, #0a1530 100%);
+      color:var(--white);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:28px;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border-radius:calc(var(--radius) + 4px);
+      padding:28px;
+      text-align:center;
+      box-shadow:0 6px 22px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    .avatar{
+      width:112px;height:112px;border-radius:999px;margin:0 auto 14px;overflow:hidden;border:3px solid rgba(255,255,255,0.06);
+      background:linear-gradient(135deg,var(--accent), #60a5fa);
+      display:flex;align-items:center;justify-content:center;font-weight:700;
+      font-size:28px;color:#022032;
+    }
+    h1{margin:6px 0 6px;font-size:20px;letter-spacing:0.2px}
+    p.lead{margin:0 0 18px;color:var(--muted);font-size:14px}
+    .links{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+    .btn{
+      display:block;padding:14px 18px;border-radius:12px;text-decoration:none;font-weight:600;
+      background:linear-gradient(90deg,var(--accent), #60a5fa);
+      color:#022032;border:0;box-shadow:0 6px 16px rgba(7,29,44,0.45);
+      transition:transform .12s ease, box-shadow .12s ease;
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn.secondary{
+      background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.06);
+      box-shadow:none;padding:12px 16px;
+    }
+    .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+    .small{font-size:13px;color:var(--muted)}
+    .socials{display:flex;gap:10px;justify-content:center;margin-top:14px}
+    .socials a{width:40px;height:40px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.03);text-decoration:none;color:var(--white);font-weight:700}
+    footer{margin-top:18px;color:var(--muted);font-size:12px}
+    /* responsive */
+    @media (max-width:420px){
+      .card{padding:20px}
+      .avatar{width:96px;height:96px;font-size:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-label="Sabun Handmade Soropaten Link Page">
+      <div class="avatar">SS</div>
+      <h1>Sabun Handmade Soropaten</h1>
+      <p class="lead">Sabun alami dari minyak jelantah — ramah lingkungan, lembut di kulit, buatan warga Soropaten ♻️</p>
+
+      <div class="links" id="links">
+        <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Sabun%20Soropaten" id="wa">🧼 Order via WhatsApp</a>
+        <a class="btn secondary" href="https://instagram.com/cerita.soropaten" id="ig">📸 @cerita.soropaten — Instagram</a>
+        <a class="btn secondary" href="#" id="shop">🛍️ Produk & Harga (coming soon)</a>
+        <a class="btn secondary" href="#" id="learn">🎥 Cara kami buat sabun (Instagram Reels)</a>
+      </div>
+
+      <div class="row">
+        <span class="small">Promo: Beli 3 gratis 1 • Free ongkir Jawa–Bali</span>
+      </div>
+
+      <div class="socials" aria-hidden="false">
+        <a href="https://instagram.com/cerita.soropaten" title="Instagram">@</a>
+      </div>
+
+      <footer>
+        ♻️ Daur ulang minyak jelantah jadi sabun — dukung kegiatan warga Soropaten<br>
+        Edit kontak & links: ganti nomor WA di file HTML.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
